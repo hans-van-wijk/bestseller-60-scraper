@@ -1,10 +1,20 @@
 {
   "genre": "spannend",
-  "week": 49,
+  "week": 50,
   "year": 2026,
-  "scraped_at": "2026-12-07T21:19:06.329041Z",
+  "scraped_at": "2026-12-15T04:22:30.818427Z",
   "source_url": "https://www.debestseller60.nl/spannend",
   "books": [
+    {
+      "cover_url": "https://static.unbidan.nl/covers/ceb0ed2f-4cf1-400a-99b0-cb228d5213e6-220.jpg",
+      "title": "Medusa",
+      "publisher": "",
+      "price": "",
+      "isbn": "",
+      "publish_date": "",
+      "description": "",
+      "rank": 1
+    },
     {
       "cover_url": "https://static.unbidan.nl/covers/a47f06d4-64f1-42e8-8a80-e8ced9b29764-220.jpg",
       "title": "Finale",
@@ -13,7 +23,7 @@
       "isbn": "",
       "publish_date": "",
       "description": "",
-      "rank": 1
+      "rank": 2
     },
     {
       "cover_url": "https://static.unbidan.nl/covers/c6ef2a77-3139-44e3-818d-c57a2f27e6e2-220.jpg",
@@ -23,7 +33,7 @@
       "isbn": "",
       "publish_date": "",
       "description": "",
-      "rank": 2
+      "rank": 3
     },
     {
       "cover_url": "https://www.debestseller60.nl/hebban/covers/2d/2db68ba6d565c7ef8c033b2bd6607c31.jpg",
@@ -33,7 +43,7 @@
       "isbn": "",
       "publish_date": "",
       "description": "",
-      "rank": 3
+      "rank": 4
     },
     {
       "cover_url": "https://static.unbidan.nl/covers/6bb1bba0-282d-4733-bc01-d47def14306c-220.jpg",
@@ -43,7 +53,7 @@
       "isbn": "",
       "publish_date": "",
       "description": "",
-      "rank": 4
+      "rank": 5
     },
     {
       "cover_url": "https://static.unbidan.nl/covers/0b3816de-8f32-45a4-a405-919e19ab024f-220.jpg",
@@ -53,7 +63,7 @@
       "isbn": "",
       "publish_date": "",
       "description": "",
-      "rank": 5
+      "rank": 6
     },
     {
       "cover_url": "https://static.unbidan.nl/covers/7cc0f63b-35c2-4d0d-816c-1ac9eae1c1e3-220.jpg",
@@ -63,7 +73,7 @@
       "isbn": "",
       "publish_date": "",
       "description": "",
-      "rank": 6
+      "rank": 7
     },
     {
       "cover_url": "https://www.debestseller60.nl/hebban/covers/4c/4c30884732cbfbef951f79a0a697f186.jpg",
@@ -73,7 +83,7 @@
       "isbn": "",
       "publish_date": "",
       "description": "",
-      "rank": 7
+      "rank": 8
     },
     {
       "cover_url": "https://static.unbidan.nl/covers/6588696b-9393-4128-868c-a0736c154b42-220.jpg",
@@ -83,21 +93,11 @@
       "isbn": "",
       "publish_date": "",
       "description": "",
-      "rank": 8
-    },
-    {
-      "cover_url": "https://static.unbidan.nl/covers/fa46ef14-a096-45e0-a482-745fa5db082a-220.jpg",
-      "title": "De heks",
-      "publisher": "",
-      "price": "",
-      "isbn": "",
-      "publish_date": "",
-      "description": "",
       "rank": 9
     },
     {
-      "cover_url": "https://static.unbidan.nl/covers/dfb12471-a0ec-4982-82bf-642e24714ded-220.jpg",
-      "title": "Dansen op een vulkaan",
+      "cover_url": "https://www.debestseller60.nl/cover/thumb/bf/9789021056531.jpg",
+      "title": "Het ultieme geheim",
       "publisher": "",
       "price": "",
       "isbn": "",
@@ -116,8 +116,8 @@
       "rank": 11
     },
     {
-      "cover_url": "https://www.debestseller60.nl/cover/thumb/bf/9789021056531.jpg",
-      "title": "Het ultieme geheim",
+      "cover_url": "https://static.unbidan.nl/covers/dfb12471-a0ec-4982-82bf-642e24714ded-220.jpg",
+      "title": "Dansen op een vulkaan",
       "publisher": "",
       "price": "",
       "isbn": "",
@@ -126,8 +126,8 @@
       "rank": 12
     },
     {
-      "cover_url": "https://static.unbidan.nl/covers/57e5bccb-1bd4-485c-997a-76bace22f18b-220.jpg",
-      "title": "De gevangene",
+      "cover_url": "https://static.unbidan.nl/covers/fa46ef14-a096-45e0-a482-745fa5db082a-220.jpg",
+      "title": "De heks",
       "publisher": "",
       "price": "",
       "isbn": "",
@@ -156,24 +156,14 @@
       "rank": 15
     },
     {
-      "cover_url": "https://static.unbidan.nl/covers/6a5dc3db-2c1c-40ac-9f54-f62ca2051a13-220.jpg",
-      "title": "Mooie meisjes",
+      "cover_url": "https://www.debestseller60.nl/hebban/covers/33/33ae38c3110c76645d8bb753ab0335e4.jpg",
+      "title": "De Camino",
       "publisher": "",
       "price": "",
       "isbn": "",
       "publish_date": "",
       "description": "",
       "rank": 16
-    },
-    {
-      "cover_url": "https://static.unbidan.nl/covers/080c0fd6-4eeb-4469-ba58-d9fc0b1c8055-220.jpg",
-      "title": "Stille geheimen",
-      "publisher": "",
-      "price": "",
-      "isbn": "",
-      "publish_date": "",
-      "description": "",
-      "rank": 17
     },
     {
       "cover_url": "https://static.unbidan.nl/covers/db1abf32-2b5a-41d9-a21e-8eef1541a639-220.jpg",
@@ -183,11 +173,21 @@
       "isbn": "",
       "publish_date": "",
       "description": "",
+      "rank": 17
+    },
+    {
+      "cover_url": "https://static.unbidan.nl/covers/6a5dc3db-2c1c-40ac-9f54-f62ca2051a13-220.jpg",
+      "title": "Mooie meisjes",
+      "publisher": "",
+      "price": "",
+      "isbn": "",
+      "publish_date": "",
+      "description": "",
       "rank": 18
     },
     {
-      "cover_url": "https://static.unbidan.nl/covers/862a72bb-a1b7-4ce8-9ea3-c972780a5337-220.jpg",
-      "title": "Texel",
+      "cover_url": "https://static.unbidan.nl/covers/9f33f5a2-f1a9-4fc9-a565-bd3feb31093c-220.jpg",
+      "title": "Zes jaar",
       "publisher": "",
       "price": "",
       "isbn": "",
@@ -196,8 +196,8 @@
       "rank": 19
     },
     {
-      "cover_url": "https://static.unbidan.nl/covers/6f1ca45a-4c7d-4f52-b901-f52c6fad9e1c-220.jpg",
-      "title": "Verkeerde afslag",
+      "cover_url": "https://static.unbidan.nl/covers/080c0fd6-4eeb-4469-ba58-d9fc0b1c8055-220.jpg",
+      "title": "Stille geheimen",
       "publisher": "",
       "price": "",
       "isbn": "",
