@@ -1,13 +1,13 @@
 {
   "genre": "spannend",
-  "week": 50,
+  "week": 51,
   "year": 2026,
-  "scraped_at": "2026-12-15T04:22:30.818427Z",
+  "scraped_at": "2026-12-21T17:29:32.225254Z",
   "source_url": "https://www.debestseller60.nl/spannend",
   "books": [
     {
-      "cover_url": "https://static.unbidan.nl/covers/ceb0ed2f-4cf1-400a-99b0-cb228d5213e6-220.jpg",
-      "title": "Medusa",
+      "cover_url": "https://static.unbidan.nl/covers/14e101d6-57db-4cce-8571-6c6213fdf8f6-220.jpg",
+      "title": "Het kerstdiner",
       "publisher": "",
       "price": "",
       "isbn": "",
@@ -16,24 +16,14 @@
       "rank": 1
     },
     {
-      "cover_url": "https://static.unbidan.nl/covers/a47f06d4-64f1-42e8-8a80-e8ced9b29764-220.jpg",
-      "title": "Finale",
+      "cover_url": "https://static.unbidan.nl/covers/ceb0ed2f-4cf1-400a-99b0-cb228d5213e6-220.jpg",
+      "title": "Medusa",
       "publisher": "",
       "price": "",
       "isbn": "",
       "publish_date": "",
       "description": "",
       "rank": 2
-    },
-    {
-      "cover_url": "https://static.unbidan.nl/covers/c6ef2a77-3139-44e3-818d-c57a2f27e6e2-220.jpg",
-      "title": "Breekpunt",
-      "publisher": "",
-      "price": "",
-      "isbn": "",
-      "publish_date": "",
-      "description": "",
-      "rank": 3
     },
     {
       "cover_url": "https://www.debestseller60.nl/hebban/covers/2d/2db68ba6d565c7ef8c033b2bd6607c31.jpg",
@@ -43,11 +33,21 @@
       "isbn": "",
       "publish_date": "",
       "description": "",
+      "rank": 3
+    },
+    {
+      "cover_url": "https://static.unbidan.nl/covers/a47f06d4-64f1-42e8-8a80-e8ced9b29764-220.jpg",
+      "title": "Finale",
+      "publisher": "",
+      "price": "",
+      "isbn": "",
+      "publish_date": "",
+      "description": "",
       "rank": 4
     },
     {
-      "cover_url": "https://static.unbidan.nl/covers/6bb1bba0-282d-4733-bc01-d47def14306c-220.jpg",
-      "title": "De Franse illusie",
+      "cover_url": "https://static.unbidan.nl/covers/1a237209-ae49-4e25-827b-1b936c1bda8b-220.jpg",
+      "title": "Het Atlantis mysterie",
       "publisher": "",
       "price": "",
       "isbn": "",
@@ -56,8 +56,8 @@
       "rank": 5
     },
     {
-      "cover_url": "https://static.unbidan.nl/covers/0b3816de-8f32-45a4-a405-919e19ab024f-220.jpg",
-      "title": "Schiereiland",
+      "cover_url": "https://static.unbidan.nl/covers/c6ef2a77-3139-44e3-818d-c57a2f27e6e2-220.jpg",
+      "title": "Breekpunt",
       "publisher": "",
       "price": "",
       "isbn": "",
@@ -66,8 +66,8 @@
       "rank": 6
     },
     {
-      "cover_url": "https://static.unbidan.nl/covers/7cc0f63b-35c2-4d0d-816c-1ac9eae1c1e3-220.jpg",
-      "title": "Kettingreactie",
+      "cover_url": "https://static.unbidan.nl/covers/6bb1bba0-282d-4733-bc01-d47def14306c-220.jpg",
+      "title": "De Franse illusie",
       "publisher": "",
       "price": "",
       "isbn": "",
@@ -86,8 +86,8 @@
       "rank": 8
     },
     {
-      "cover_url": "https://static.unbidan.nl/covers/6588696b-9393-4128-868c-a0736c154b42-220.jpg",
-      "title": "Haar laatste adem",
+      "cover_url": "https://static.unbidan.nl/covers/0b3816de-8f32-45a4-a405-919e19ab024f-220.jpg",
+      "title": "Schiereiland",
       "publisher": "",
       "price": "",
       "isbn": "",
@@ -96,8 +96,8 @@
       "rank": 9
     },
     {
-      "cover_url": "https://www.debestseller60.nl/cover/thumb/bf/9789021056531.jpg",
-      "title": "Het ultieme geheim",
+      "cover_url": "https://static.unbidan.nl/covers/7cc0f63b-35c2-4d0d-816c-1ac9eae1c1e3-220.jpg",
+      "title": "Kettingreactie",
       "publisher": "",
       "price": "",
       "isbn": "",
@@ -106,24 +106,14 @@
       "rank": 10
     },
     {
-      "cover_url": "https://static.unbidan.nl/covers/4f63dcf2-1b18-4f2e-a5d1-1f4ba374985d-220.jpg",
-      "title": "Gouden uur",
+      "cover_url": "https://static.unbidan.nl/covers/6588696b-9393-4128-868c-a0736c154b42-220.jpg",
+      "title": "Haar laatste adem",
       "publisher": "",
       "price": "",
       "isbn": "",
       "publish_date": "",
       "description": "",
       "rank": 11
-    },
-    {
-      "cover_url": "https://static.unbidan.nl/covers/dfb12471-a0ec-4982-82bf-642e24714ded-220.jpg",
-      "title": "Dansen op een vulkaan",
-      "publisher": "",
-      "price": "",
-      "isbn": "",
-      "publish_date": "",
-      "description": "",
-      "rank": 12
     },
     {
       "cover_url": "https://static.unbidan.nl/covers/fa46ef14-a096-45e0-a482-745fa5db082a-220.jpg",
@@ -133,27 +123,7 @@
       "isbn": "",
       "publish_date": "",
       "description": "",
-      "rank": 13
-    },
-    {
-      "cover_url": "https://static.unbidan.nl/covers/b56c1476-631c-458b-822d-2330566b3b3b-220.jpg",
-      "title": "Andere werelden dan deze",
-      "publisher": "",
-      "price": "",
-      "isbn": "",
-      "publish_date": "",
-      "description": "",
-      "rank": 14
-    },
-    {
-      "cover_url": "https://static.unbidan.nl/covers/e91d5a95-0ca8-4072-84e7-8cab53139ef0-220.jpg",
-      "title": "Tom Clancy. Defensieprotocol",
-      "publisher": "",
-      "price": "",
-      "isbn": "",
-      "publish_date": "",
-      "description": "",
-      "rank": 15
+      "rank": 12
     },
     {
       "cover_url": "https://www.debestseller60.nl/hebban/covers/33/33ae38c3110c76645d8bb753ab0335e4.jpg",
@@ -163,7 +133,17 @@
       "isbn": "",
       "publish_date": "",
       "description": "",
-      "rank": 16
+      "rank": 13
+    },
+    {
+      "cover_url": "https://static.unbidan.nl/covers/4f63dcf2-1b18-4f2e-a5d1-1f4ba374985d-220.jpg",
+      "title": "Gouden uur",
+      "publisher": "",
+      "price": "",
+      "isbn": "",
+      "publish_date": "",
+      "description": "",
+      "rank": 14
     },
     {
       "cover_url": "https://static.unbidan.nl/covers/db1abf32-2b5a-41d9-a21e-8eef1541a639-220.jpg",
@@ -173,11 +153,31 @@
       "isbn": "",
       "publish_date": "",
       "description": "",
+      "rank": 15
+    },
+    {
+      "cover_url": "https://www.debestseller60.nl/cover/thumb/bf/9789021056531.jpg",
+      "title": "Het ultieme geheim",
+      "publisher": "",
+      "price": "",
+      "isbn": "",
+      "publish_date": "",
+      "description": "",
+      "rank": 16
+    },
+    {
+      "cover_url": "https://static.unbidan.nl/covers/dfb12471-a0ec-4982-82bf-642e24714ded-220.jpg",
+      "title": "Dansen op een vulkaan",
+      "publisher": "",
+      "price": "",
+      "isbn": "",
+      "publish_date": "",
+      "description": "",
       "rank": 17
     },
     {
-      "cover_url": "https://static.unbidan.nl/covers/6a5dc3db-2c1c-40ac-9f54-f62ca2051a13-220.jpg",
-      "title": "Mooie meisjes",
+      "cover_url": "https://static.unbidan.nl/covers/b56c1476-631c-458b-822d-2330566b3b3b-220.jpg",
+      "title": "Andere werelden dan deze",
       "publisher": "",
       "price": "",
       "isbn": "",
@@ -186,8 +186,8 @@
       "rank": 18
     },
     {
-      "cover_url": "https://static.unbidan.nl/covers/9f33f5a2-f1a9-4fc9-a565-bd3feb31093c-220.jpg",
-      "title": "Zes jaar",
+      "cover_url": "https://static.unbidan.nl/covers/080c0fd6-4eeb-4469-ba58-d9fc0b1c8055-220.jpg",
+      "title": "Stille geheimen",
       "publisher": "",
       "price": "",
       "isbn": "",
@@ -196,8 +196,8 @@
       "rank": 19
     },
     {
-      "cover_url": "https://static.unbidan.nl/covers/080c0fd6-4eeb-4469-ba58-d9fc0b1c8055-220.jpg",
-      "title": "Stille geheimen",
+      "cover_url": "https://static.unbidan.nl/covers/57e5bccb-1bd4-485c-997a-76bace22f18b-220.jpg",
+      "title": "De gevangene",
       "publisher": "",
       "price": "",
       "isbn": "",
